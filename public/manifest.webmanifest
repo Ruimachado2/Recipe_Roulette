@@ -1,0 +1,14 @@
+{
+  "name": "Recipe Roulette",
+  "short_name": "Recipes",
+  "description": "Save the recipes you love. Can't decide? Summon a random one.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#e2553a",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
